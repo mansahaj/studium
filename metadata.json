@@ -1,0 +1,5 @@
+{
+  "name": "Studium AI Interpreter",
+  "description": "An interactive web-based interpreter for the 'Studium' programming language. Designed for students, it uses AI to not only run the code but also provide a detailed, step-by-step explanation of its execution, making complex concepts easier to understand.",
+  "requestFramePermissions": []
+}
